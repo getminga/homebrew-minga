@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
 cask "minga-mac" do
-  version "0.1.0beta547"
-  sha256 "07c4869671d6564335e5cb5d761e2819a28b4d598737fe675d4eb3733b1e86b8"
+  version "0.1.0beta548"
+  sha256 "187d2e67f13921ba12a3b4f1bd99eec1437042d8e5a14a51813c332915cd049a"
 
-  url "https://github.com/jsmestad/minga/releases/download/v0.1.0-dev.547/Minga_0.1.0-dev.547.dmg"
+  url "https://github.com/jsmestad/minga/releases/download/v0.1.0-dev.548/Minga_0.1.0-dev.548.dmg"
   name "Minga"
   desc "BEAM-powered modal text editor with native macOS GUI"
   homepage "https://github.com/jsmestad/minga"
