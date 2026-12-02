@@ -1,18 +1,18 @@
 # Homebrew Tap for Minga
 
-[Minga](https://github.com/jsmestad/minga) is a BEAM-powered modal text editor with a Zig terminal renderer and a native macOS GUI.
+[Minga](https://github.com/getminga/minga) is a BEAM-powered modal text editor with a Zig terminal renderer and a native macOS GUI.
 
 ## Install the TUI binary
 
 ```bash
-brew tap jsmestad/minga
+brew tap getminga/minga
 brew install minga
 ```
 
 ## Install the macOS app
 
 ```bash
-brew tap jsmestad/minga
+brew tap getminga/minga
 brew install --cask minga-mac
 ```
 

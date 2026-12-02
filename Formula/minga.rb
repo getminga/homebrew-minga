@@ -2,7 +2,7 @@
 
 class Minga < Formula
   desc "BEAM-powered modal text editor for the terminal"
-  homepage "https://github.com/jsmestad/minga"
+  homepage "https://github.com/getminga/minga"
   version "0.1.0beta652"
   license "MIT"
 
@@ -10,7 +10,7 @@ class Minga < Formula
 
   depends_on ArchRequirement => :arm64
 
-  url "https://github.com/jsmestad/minga/releases/download/v0.1.0-dev.652/minga_0.1.0-dev.652_macos_aarch64.tar.gz"
+  url "https://github.com/getminga/minga/releases/download/v0.1.0-dev.652/minga_0.1.0-dev.652_macos_aarch64.tar.gz"
   sha256 "2697502aa747560beab1d0ea930fab3e809da67b8f6eaeb5b08d6b50d95622e5"
 
   def install
