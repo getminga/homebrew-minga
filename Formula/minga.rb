@@ -3,15 +3,15 @@
 class Minga < Formula
   desc "BEAM-powered modal text editor for the terminal"
   homepage "https://github.com/getminga/minga"
-  version "0.1.0beta3281"
+  version "0.1.0beta3285"
   license "MIT"
 
   depends_on macos: :sequoia
 
   depends_on ArchRequirement => :arm64
 
-  url "https://github.com/getminga/minga/releases/download/v0.1.0-dev.3281/minga_0.1.0-dev.3281_macos_aarch64.tar.gz"
-  sha256 "0bf91529fef3729c98760141bfeab1c493a37363ecca26428bb3b961f3144a40"
+  url "https://github.com/getminga/minga/releases/download/v0.1.0-dev.3285/minga_0.1.0-dev.3285_macos_aarch64.tar.gz"
+  sha256 "3f19d670898255b0235b580f97e187e51070763f52eef7f0812871e4ac86c809"
 
   def install
     # Homebrew stages inside the archive's single minga/ directory.
@@ -20,6 +20,6 @@ class Minga < Formula
   end
 
   test do
-    assert_equal "minga 0.1.0-dev.3281", shell_output("#{bin}/minga --version").strip
+    assert_equal "minga 0.1.0-dev.3285", shell_output("#{bin}/minga --version").strip
   end
 end
