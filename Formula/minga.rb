@@ -3,15 +3,15 @@
 class Minga < Formula
   desc "BEAM-powered headless modal text editor and MCP bridge"
   homepage "https://github.com/getminga/minga"
-  version "0.1.0beta3598"
+  version "0.1.0beta3603"
   license "MIT"
 
   depends_on macos: :tahoe
 
   depends_on ArchRequirement => :arm64
 
-  url "https://github.com/getminga/minga/releases/download/v0.1.0-dev.3598/minga_0.1.0-dev.3598_macos_aarch64.tar.gz"
-  sha256 "044b9c9e60a4077a211e78fbf2c25a5e47b5c483c9918bb38796e634b67d405d"
+  url "https://github.com/getminga/minga/releases/download/v0.1.0-dev.3603/minga_0.1.0-dev.3603_macos_aarch64.tar.gz"
+  sha256 "212522959cd5e0bc67dc1ae9085082fc5d5549383dd74b10c92a425eb555fc4a"
 
   def install
     # Homebrew stages inside the archive's single minga/ directory.
@@ -20,6 +20,6 @@ class Minga < Formula
   end
 
   test do
-    assert_equal "minga 0.1.0-dev.3598", shell_output("#{bin}/minga --version").strip
+    assert_equal "minga 0.1.0-dev.3603", shell_output("#{bin}/minga --version").strip
   end
 end
